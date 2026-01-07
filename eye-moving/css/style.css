@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	
+	box-sizing: border-box;
+}
+
+button:focus, input:focus, textarea:focus {
+	outline: 0;
+}
+
+body {
+ 		min-height: 100vh;
+ 		background-color: gray;
+ 		--fluid: clamp(16px, 16px + 3vw, 32px);
+ 		font-size: #{'round(down, var(--fluid), 2px)'};
+ 		font-family: 'Poppins', sans-serif;
+ 		display: grid;
+ 		place-content: center;
+}
+
+.face {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 24px;
+}
+
+.eyes {
+	display: flex;
+	gap: 6px;
+}
+
+.eye {
+	border-radius: 50%;
+	width: 68px;
+	aspect-ratio: 1/1;
+	background-color: gold;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.eyeball {
+	width: 20px;
+	aspect-ratio: 1/1;
+	background-color: #222;
+	border-radius: 50%;
+	transition: translate 0.05s ease-out;
+}
+
+.mouth {
+	width: 48px;
+	height: 32px;
+	border-bottom: 16px solid gold;
+	border-radius: 50%;
+	rotate: -15deg;
+}
